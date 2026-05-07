@@ -31,6 +31,8 @@
 
           data(lv_content) = cl_bcs_convert=>xstring_to_string( iv_xstr = lv_result iv_cp = '4110' ).
       ENDLOOP.
+
+     CATCH cx_root.
 	  
 	ENDTRY.
 
